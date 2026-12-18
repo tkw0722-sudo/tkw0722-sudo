@@ -31,4 +31,5 @@ My work sits at the intersection of **real-world operations and pragmatic AI aut
 - **Endurance**: 6-time Oxfam Trailwalker finisher & team coordination lead.
 
 ### Contact
-- Email: `tkw0722@gmail.com`
+- **Email**: `tkw0722@gmail.com`
+- **LinkedIn**: [linkedin.com/in/kaiwing-tong-27561439](https://www.linkedin.com/in/kaiwing-tong-27561439/)
