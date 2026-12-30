@@ -1,34 +1,50 @@
 # Hi, I'm Kelvin Tong (Tong Kai Wing)
 
-**Commercial & Operations Manager | Python & AI Workflow Automation | Risk & Vendor Governance**  
-Hong Kong (GMT+8) · Open to Hong Kong (Hybrid/Onsite) & Global Remote roles
+**Operations Director | AI Operations, Agentic Workflow Automation & AI Governance | Applied Physics & Python**  
+Hong Kong (GMT+8) · Open to Hong Kong (Hybrid/Onsite) & Global Remote / APAC-eligible roles
 
 ---
 
 ### About Me
-I am an Applied Physics-trained Commercial & Operations Manager (BSc, City University of Hong Kong; Exchange & Computational Research, University of Hannover, Germany) with **14+ years of experience in commercial operations, vendor & risk governance, and cross-functional execution**.
+I am an Applied Physics-trained Operations Director (BSc, City University of Hong Kong; Exchange & Computational Research, University of Hannover, Germany) with **14+ years of experience uniting commercial operations, vendor & SLA governance, operating-model transformation, and practical AI/LLM workflow adoption** across Hong Kong and Greater China.
 
-My work sits at the intersection of **real-world operations and pragmatic AI automation**: applying Python, MATLAB, quantitative modeling, structured evaluations, and practical LLM workflows to turn manual, judgment-heavy operational processes into repeatable, auditable systems.
+Since January 2024, I have served as **Operations Director at Renyan Group Limited (仁言集團有限公司 / 仁言企业咨询（广州）有限公司)**, directing cross-border enterprise consulting operations across Hong Kong and Guangzhou—standardizing operating models, redesigning manual processes, and leading practical AI/LLM workflow adoption backed by human-in-the-loop (HITL) quality controls and governance gates.
+
+Previously, across 12 years at **ONES Trading Limited** in Hong Kong (most recently **Commercial & Operations Manager, 2018–Dec 2023**), I led a 5-person operational and account team, oversaw budgets and commercial P&L discipline, managed Mainland China supplier vetting, contract negotiations, and SLA compliance, and built Python/MATLAB automated reporting workflows.
+
+My portfolio focuses on **pragmatic, auditable AI Operations & Governance**: turning judgment-heavy operational processes into deterministic, CI-tested Python systems with clear human-in-the-loop escalation paths.
+
+---
 
 ### Core Focus Areas
-- **AI Operations & Workflow Automation**: Practical LLM pipelines, human-in-the-loop (HITL) escalation gates, and automated executive reporting.
-- **AI Evaluation & Governance**: Golden dataset regression harnesses, strict JSON schema validation, policy guardrails, and A/B release gates.
-- **Commercial Operations & Vendor Risk**: Deterministic multi-pillar risk scoring, SLA tracking, compliance oversight, and auditable escalation workflows.
-- **Quantitative Analysis**: Applied physics-trained analytical modeling, stochastic simulation, and leak-free walk-forward validation.
+- **AI Operations & Agentic Workflows**: Practical LLM pipelines, human-in-the-loop (HITL) escalation gates, exception triage, and automated executive reporting.
+- **AI Evaluation & Governance**: Golden dataset regression harnesses, tag-sliced risk checks, strict JSON schema validation, policy guardrails, latency/cost ceilings, and CI release gates.
+- **Commercial Operations & Vendor Risk**: Deterministic multi-pillar risk scoring, SLA drift alerting, contract & supplier governance, and auditable escalation workflows.
+- **Quantitative Analysis**: Applied physics-trained analytical modeling, stochastic simulation, regime-conditional attribution, and leak-free walk-forward validation.
 
-### Featured Showcase Projects *(100% Synthetic Data · Zero Secrets · Zero External Dependencies)*
+---
+
+### Featured Showcase Projects *(100% Synthetic Data · Zero Secrets · Pure Python 3.10+ Stdlib · CI-Tested)*
 
 | Repository | Focus | Highlights |
 | --- | --- | --- |
-| [**`ops-vendor-risk-automation`**](https://github.com/tkw0722-sudo/ops-vendor-risk-automation) | AI Operations & Vendor Governance | Deterministic 4-pillar risk scoring + hard-overrides, offline `MockLLMProvider` (with optional env-var OpenAI adapter), HITL escalation queues, JSONL audit trail, and automated Markdown/JSON executive reports. |
-| [**`ai-ops-eval-harness`**](https://github.com/tkw0722-sudo/ai-ops-eval-harness) | AI Evals & Release Governance | 20-case synthetic golden dataset (including prompt-injection & missing-evidence edge cases), strict output schema checks, policy guardrails, calibration gap tracking, and CI-ready A/B release gates. |
-| [**`quant-regime-backtest-lab`**](https://github.com/tkw0722-sudo/quant-regime-backtest-lab) | Quantitative Modeling & Backtesting | Seeded Markov regime-switching GBM generator, causal Dual-MA & volatility-targeted momentum strategies, leak-free next-bar backtester with causality tests, and rolling out-of-sample walk-forward validation. |
+| [**`ops-vendor-risk-automation`**](https://github.com/tkw0722-sudo/ops-vendor-risk-automation) | AI Operations & Vendor Governance | Deterministic 4-pillar risk scoring + hard overrides, CSV export & SLA degradation trend delta alerts (`>=10` pt drift), offline `MockLLMProvider` (with optional env-var OpenAI adapter), HITL escalation queues, JSONL audit trail, and automated Markdown/JSON/CSV executive reports. |
+| [**`ai-ops-eval-harness`**](https://github.com/tkw0722-sudo/ai-ops-eval-harness) | AI Evals & Release Governance | 20-case synthetic golden dataset (including prompt-injection & missing-evidence edge cases), tag-sliced evaluation metrics, latency & cost budget regression ceilings, strict output schema checks, calibration tracking, and CI-ready A/B release gates. |
+| [**`quant-regime-backtest-lab`**](https://github.com/tkw0722-sudo/quant-regime-backtest-lab) | Quantitative Modeling & Backtesting | Seeded Markov regime-switching GBM generator, causal Dual-MA & volatility-targeted momentum strategies, leak-free next-bar backtester with causality tests, rolling out-of-sample walk-forward validation, regime-conditional performance attribution, and max drawdown duration analytics. |
 
-### Background & Languages
-- **Experience**: Commercial & Operations Manager (`2018–Present`) & Operations and Client Relations Executive (`2012–2018`) at ONES Trading Limited; former HK Mathematical Olympiad Instructor (`2008–2011`).
-- **Education**: BSc Applied Physics, City University of Hong Kong (`2008–2011`); Exchange & Computational Research, University of Hannover, Germany (`2011–2012`).
+*(Actively expanded weekly with new zero-secret, pure-Python AI Operations, AI Governance, and Commercial Analytics projects.)*
+
+---
+
+### Background, Leadership & Languages
+- **Current Role**: Operations Director, **Renyan Group Limited** (`Jan 2024–Present`) — cross-border enterprise consulting operations (HK & Guangzhou), process optimization, and practical AI/LLM workflow governance.
+- **Previous Experience**: Commercial & Operations Manager (`2018–Dec 2023`, 5-person team) & Operations and Client Relations Executive (`2012–2018`) at **ONES Trading Limited**; Research Assistant, **University of Hannover** (`2011–2012`); HK Mathematical Olympiad Instructor (`2008–2011`).
+- **Business Network & Leadership**: Leadership Team, **BNI ACE Chapter, Hong Kong** (`Jun 2025–Present`) — cross-industry B2B commercial collaboration, weekly commercial presentations & referral matching, and chapter operations/event organization.
+- **Education**: BSc Applied Physics (Minor in Atmospheric Science), **City University of Hong Kong** (`2008–2011`); International Academic Exchange, **University of Hannover, Germany** (`Summer 2011`).
 - **Languages**: Cantonese (Native) · English (Fluent) · Mandarin (Fluent)
-- **Endurance**: 6-time Oxfam Trailwalker finisher & team coordination lead.
+- **Endurance**: 6-time Oxfam Trailwalker (100 km) finisher & team coordination lead.
+
+---
 
 ### Contact
 - **Email**: `tkw0722@gmail.com`
