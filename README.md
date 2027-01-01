@@ -24,16 +24,17 @@ My portfolio focuses on **pragmatic, auditable AI Operations & Governance**: tur
 
 ---
 
-### Featured Showcase Projects *(100% Synthetic Data · Zero Secrets · Pure Python 3.10+ Stdlib · CI-Tested)*
+### Featured Showcase Projects *(100% Synthetic Data · Zero Secrets · Zero API Keys · CI-Tested)*
 
 | Repository | Focus | Highlights |
 | --- | --- | --- |
+| [**`aegisops`**](https://github.com/tkw0722-sudo/aegisops) ⭐ | **Flagship · AI Agent Firewall & HITL Control Plane** | Lightweight zero-trust runtime governance firewall for Python, OpenAI & MCP tool calls—declarative YAML policies, budget/token caps, PII/secret redaction & prompt-injection blocking, SQLite HITL approval queue, `SHA-256` hash-chained JSONL flight recorder, time-travel replay + CI eval gates (`62.5% → 100%`, `0` critical viols), and offline FastAPI + WebSocket Control Plane UI (`aegisops demo`). |
 | [**`ai-governance-risk-register`**](https://github.com/tkw0722-sudo/ai-governance-risk-register) | AI Governance & Risk Tiering | Pure-Python enterprise AI & agentic use-case risk register modeled on HKMA GenAI & EU AI Act risk-tiering themes—deterministic `0–100` scoring + prohibited overrides, 10 context-aware mandatory HITL/audit/kill-switch controls, SLA-accelerated remediation, overdue review alerts, canonical `SHA-256` integrity hashing, Markdown/CSV/JSON scorecards, and `--strict` CI release gates. |
 | [**`ops-vendor-risk-automation`**](https://github.com/tkw0722-sudo/ops-vendor-risk-automation) | AI Operations & Vendor Governance | Deterministic 4-pillar risk scoring + hard overrides, CSV export & SLA degradation trend delta alerts (`>=10` pt drift), offline `MockLLMProvider` (with optional env-var OpenAI adapter), HITL escalation queues, JSONL audit trail, and automated Markdown/JSON/CSV executive reports. |
 | [**`ai-ops-eval-harness`**](https://github.com/tkw0722-sudo/ai-ops-eval-harness) | AI Evals & Release Governance | 20-case synthetic golden dataset (including prompt-injection & missing-evidence edge cases), tag-sliced evaluation metrics, latency & cost budget regression ceilings, strict output schema checks, calibration tracking, and CI-ready A/B release gates. |
 | [**`quant-regime-backtest-lab`**](https://github.com/tkw0722-sudo/quant-regime-backtest-lab) | Quantitative Modeling & Backtesting | Seeded Markov regime-switching GBM generator, causal Dual-MA & volatility-targeted momentum strategies, leak-free next-bar backtester with causality tests, rolling out-of-sample walk-forward validation, regime-conditional performance attribution, and max drawdown duration analytics. |
 
-*(Actively expanded weekly with new zero-secret, pure-Python AI Operations, AI Governance, and Commercial Analytics projects.)*
+*(Actively expanded with new zero-secret AI Operations, Agentic Governance, and Commercial Analytics projects.)*
 
 ---
 
